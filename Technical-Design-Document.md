@@ -79,4 +79,15 @@ Firebase Analytic memungkinkan developer untuk melakukan tracking pada aktivitas
 
 # 4. Technical Design
 ## 4.1 Class Diagram
+![](https://i.ibb.co/MDhvVYM/Class-Diagram1.png)
 
+## 4.2 Activity Diagram
+![](https://i.ibb.co/bFzwGVh/Class-Diagram-Page-2-drawio.png)
+
+#5. Administrative Data
+## 5.1 Other
+
+| Category | Value | Note |
+| ------------- | ------------- | ------------- |
+| Google Firebase | bintangfr99@gmail.com | Email untuk mengakses Firebase |
+| Username | Bintang Fathur Rahman | Repository Owner |
