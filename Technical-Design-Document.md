@@ -76,3 +76,7 @@ Local save akan diupload ke firebase storage menggunakan module firebase storage
 
 ## 3.6 Firebase Analytic
 Firebase Analytic memungkinkan developer untuk melakukan tracking pada aktivitas user tergantung dari parameter apa saja yang ingin di track.
+
+# 4. Technical Design
+## 4.1 Class Diagram
+
