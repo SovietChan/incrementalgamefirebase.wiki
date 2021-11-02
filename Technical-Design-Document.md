@@ -84,7 +84,7 @@ Firebase Analytic memungkinkan developer untuk melakukan tracking pada aktivitas
 ## 4.2 Activity Diagram
 ![](https://i.ibb.co/bFzwGVh/Class-Diagram-Page-2-drawio.png)
 
-#5. Administrative Data
+# 5. Administrative Data
 ## 5.1 Other
 
 | Category | Value | Note |
